@@ -6,8 +6,6 @@
       "name": "software-factory",
       "devDependencies": {
         "@types/bun": "latest",
-      },
-      "peerDependencies": {
         "typescript": "^7",
       },
     },
