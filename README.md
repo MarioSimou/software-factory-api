@@ -38,4 +38,9 @@ bun run build       # bundle to dist/server.js
 
 Format files in place with `bun run fmt`.
 
+## Contributing
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for the coding practices this
+repository follows. Coding agents should also read [AGENTS.md](./AGENTS.md).
+
 This project was created using `bun init` in bun v1.5.0. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
