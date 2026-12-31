@@ -1,6 +1,6 @@
-declare module 'bun' {
+declare module "bun" {
   interface Env {
-    readonly PORT?: string
-    readonly HOSTNAME?: string
+    readonly PORT?: string;
+    readonly HOSTNAME?: string;
   }
 }
